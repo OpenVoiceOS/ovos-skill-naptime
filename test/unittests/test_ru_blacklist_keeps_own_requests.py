@@ -7,7 +7,7 @@ own sample "включи режим сна".
 from pathlib import Path
 
 import pytest
-from ovos_m2v_pipeline import _word_sequence
+from ovos_m2v_pipeline.slots import word_sequence as _word_sequence
 from ovos_spec_tools.resources import LocaleResources
 from padacioso import IntentContainer
 
