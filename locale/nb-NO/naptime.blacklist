@@ -1,0 +1,7 @@
+# Undertrykker naptime for timer-, alarm- og medieforespørsler som bare
+# deler ordet "sove" med en naptime-formulering, men hører til en annen
+# skill, f.eks. "sett en sovetimer på ti minutter" eller "spill litt sovemusikk".
+timer
+alarm
+spill
+sovetimer
