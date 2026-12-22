@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.12.3a2](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.3a2) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.3a1...0.12.3a2)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#172](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/172) ([andlo](https://github.com/andlo))
+- fix\(test\): import word\_sequence from ovos\_m2v\_pipeline.slots [\#171](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/171) ([andlo](https://github.com/andlo))
+- feat: Norwegian Bokmål \(nb-NO\), machine translated [\#170](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/170) ([andlo](https://github.com/andlo))
+
 ## [0.12.3a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.3a1) (2026-11-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.2a3...0.12.3a1)
@@ -375,33 +385,17 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.15a1...0.3.15)
 
-**Merged pull requests:**
-
-- Release 0.3.15a1 [\#70](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/70) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.3.15a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.15a1) (2025-06-08)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.14...0.3.15a1)
-
-**Merged pull requests:**
-
-- workshop 7.X.X [\#69](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/69) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.3.14](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.14) (2025-05-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.14a1...0.3.14)
 
-**Merged pull requests:**
-
-- Release 0.3.14a1 [\#68](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/68) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.3.14a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.14a1) (2025-05-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.13...0.3.14a1)
-
-**Merged pull requests:**
-
-- fix: standardize urls / skill-id / pypi-name [\#67](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/67) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.3.13](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.13) (2025-02-27)
 
