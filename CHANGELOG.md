@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.4a2](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.4a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.4a1...0.12.4a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#178](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/178) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.12.4a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.4a1) (2026-12-24)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.3a2...0.12.4a1)
@@ -369,10 +377,6 @@
 ## [0.3.16a3](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.16a3) (2026-03-09)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.16a2...0.3.16a3)
-
-**Merged pull requests:**
-
-- Complete French naptime locale [\#75](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/75) ([goldyfruit](https://github.com/goldyfruit))
 
 ## [0.3.16a2](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.16a2) (2025-11-17)
 
