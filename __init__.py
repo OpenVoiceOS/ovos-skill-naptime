@@ -146,6 +146,9 @@ class NapTimeSkill(OVOSSkill):
         """STT is disabled, but command can be sent via cli"""
         # a listener that restarted while asleep is awake, and does not answer
         self.awaken()
+        self.display_waking_face()
+        self.enclosure.eyes_reset()
+        self.enclosure.eyes_brightness(self.old_brightness)
         # tell ovos-listener to wake up
         self.bus.emit(message.forward("recognizer_loop:wake_up"))
         # Announce that the unit is awake
