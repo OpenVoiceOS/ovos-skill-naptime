@@ -56,7 +56,9 @@ class TestListenerLifecycleTopics(unittest.TestCase):
         if listener_answers:
             bus.on("recognizer_loop:wake_up",
                    lambda m: bus.emit(m.forward(SpecMessage.LISTENER_AWOKEN)))
+        self.faces = []
         with patch.object(skill, "speak_dialog") as speak, \
+                patch.object(type(skill.gui), "show_face", lambda gui, **kw: self.faces.append(kw)), \
                 patch.dict(skill.config_core, {"confirm_listening": True}):
             skill.handle_go_to_sleep(Message("naptime.intent"))
             speak.reset_mock()
@@ -73,6 +75,9 @@ class TestListenerLifecycleTopics(unittest.TestCase):
         self.assertIn("mycroft.volume.unmute", topics)
         self.assertIn("configuration.patch", topics)
         self.assertEqual(dialogs, ["i_am_awake"])
+        self.assertEqual(self.faces[-1], {"awake": True, "override_idle": 5})
+        self.assertIn("enclosure.eyes.reset", topics)
+        self.assertIn("enclosure.eyes.level", topics)
 
     def test_wake_up_is_announced_once_when_the_listener_answers(self):
         skill, topics, dialogs = self._sleep_then_wake(listener_answers=True)
