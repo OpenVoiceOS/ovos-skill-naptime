@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.12.4a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.4a1) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.3a2...0.12.4a1)
+
+**Merged pull requests:**
+
+- fix: wake up when the listener is already awake [\#175](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/175) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- ci: publish the alpha when a fork pull request is merged [\#174](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/174) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.12.3a2](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.12.3a2) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.12.3a1...0.12.3a2)
@@ -369,17 +378,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.16a1...0.3.16a2)
 
-**Merged pull requests:**
-
-- es-es/translate [\#73](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/73) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-
 ## [0.3.16a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.16a1) (2025-09-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.15...0.3.16a1)
-
-**Merged pull requests:**
-
-- Add pt-BR [\#71](https://github.com/OpenVoiceOS/ovos-skill-naptime/pull/71) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.3.15](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.15) (2025-06-08)
 
@@ -443,15 +444,15 @@
 
 ## [0.3.9](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.9) (2024-12-02)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a3...0.3.9)
-
-## [0.3.9a3](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.9a3) (2024-12-02)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a4...0.3.9a3)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a4...0.3.9)
 
 ## [0.3.9a4](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.9a4) (2024-12-02)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a1...0.3.9a4)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a3...0.3.9a4)
+
+## [0.3.9a3](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.9a3) (2024-12-02)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-naptime/compare/0.3.9a1...0.3.9a3)
 
 ## [0.3.9a1](https://github.com/OpenVoiceOS/ovos-skill-naptime/tree/0.3.9a1) (2024-11-25)
 
