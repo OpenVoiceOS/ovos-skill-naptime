@@ -1,0 +1,17 @@
+{
+  "skill_id": "ovos-skill-naptime.openvoiceos",
+  "source": "https://github.com/OpenVoiceOS/ovos-skill-naptime",
+  "name": "Naptime",
+  "description": "Legg assistenten til å sove når du ikke vil bli forstyrret.",
+  "examples": [
+    "Gå i seng",
+    "Tid for en lur",
+    "Våkn opp"
+  ],
+  "tags": [
+    "lur",
+    "naptime",
+    "sove",
+    "ikke-forstyrr"
+  ]
+}
