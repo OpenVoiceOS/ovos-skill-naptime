@@ -144,9 +144,12 @@ class NapTimeSkill(OVOSSkill):
     @intent_handler("wake_up.intent", requires_context=["sleeping_state"])
     def handle_wakeup(self, message: Message):
         """STT is disabled, but command can be sent via cli"""
-        self.started_by_skill = True
+        # a listener that restarted while asleep is awake, and does not answer
+        self.awaken()
         # tell ovos-listener to wake up
         self.bus.emit(message.forward("recognizer_loop:wake_up"))
+        # Announce that the unit is awake
+        self.speak_dialog("i_am_awake", wait=True)
 
     def handle_awoken(self, message: Message):
         """Handler for the mycroft.awoken message
