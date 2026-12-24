@@ -29,12 +29,12 @@ It needs no internet connection and no API key.
 
 | You say | Result | It answers |
 | :--- | :--- | :--- |
-| "Go to sleep" | The listener sleeps. | "I'm going to sleep. Say '{wake_word}, wake up' to get my attention again." |
-| "Nap time" | The listener sleeps. | "Alright, going to sleep. You can rouse me by saying '{wake_word}, wake up'." |
-| "Take a power nap" | The listener sleeps. | "Going to sleep now. Say '{wake_word}, wake up' to get me up." |
-| "Enter sleep mode" | The listener sleeps. | "I'm going to sleep. Say '{wake_word}, wake up' to get my attention again." |
-| "Stop listening" | The listener sleeps. | "Going to sleep now. Say '{wake_word}, wake up' to get me up." |
-| The wake word, then "wake up" | The listener wakes. | "I'm awake" |
+| "Go to sleep" | The listener sleeps. | `I'm going to sleep. Say '{wake_word}, wake up' to get my attention again.` |
+| "Nap time" | The listener sleeps. | `Alright, going to sleep. You can rouse me by saying '{wake_word}, wake up'.` |
+| "Take a power nap" | The listener sleeps. | `Going to sleep now. Say '{wake_word}, wake up' to get me up.` |
+| "Enter sleep mode" | The listener sleeps. | `I'm going to sleep. Say '{wake_word}, wake up' to get my attention again.` |
+| "Stop listening" | The listener sleeps. | `Going to sleep now. Say '{wake_word}, wake up' to get me up.` |
+| The wake word, then "wake up" | The listener wakes. | `I'm awake` |
 
 The skill picks one of its sleep sentences at random.
 `{wake_word}` is the name of your wake word in the configuration, for example `hey_mycroft`.

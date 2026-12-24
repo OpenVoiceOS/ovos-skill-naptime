@@ -85,6 +85,7 @@ After that time, wake the listener by voice.
 The skill speaks the value of `listener.wake_word` when `hotwords` has a key with that name.
 Set `listener.wake_word` to a key of `hotwords`.
 With another value, the sleep command can stop with an error, and the listener stays awake.
+Read [issue 177](https://github.com/OpenVoiceOS/ovos-skill-naptime/issues/177).
 
 ## Languages
 
