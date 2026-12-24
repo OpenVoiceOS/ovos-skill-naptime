@@ -60,8 +60,13 @@ The [wake word page](https://openvoiceos.github.io/beta-technical-manual/wake-wo
 ## Wake the listener with text
 
 `wake_up.intent` serves text input, for example from a command line client.
-Speech does not reach it, because the sleeping listener does not transcribe.
-When it matches, the skill sends `recognizer_loop:wake_up` to the listener.
+Speech does not reach it while the listener sleeps, because a sleeping listener does not transcribe.
+When it matches, the skill does these steps, and it does not wait for an answer from the listener:
+
+1. It undoes the mute and its change of `confirm_listening`, and removes the `sleeping_state` context.
+2. It shows the awake face and resets the Mark 1 eyes.
+3. It sends `recognizer_loop:wake_up` to the listener.
+4. It says "I'm awake".
 
 The intent matches only while the `sleeping_state` context is live.
 `ovos-workshop` gives this context a life of `context.timeout` minutes, and the default is 2.

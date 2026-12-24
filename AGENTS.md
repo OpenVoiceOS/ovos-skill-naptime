@@ -61,5 +61,6 @@ python3 docs/check_examples.py
 - `.github/workflows/skill-check.yml` fails when the en-US locale is missing.
 - The sleep intent puts `ovos.listener.sleep` on the bus.
 - The wake-up handler runs one time for `ovos.listener.awoken` or `mycroft.awoken`.
+- A typed wake-up restores the device without an answer from the listener, and speaks `i_am_awake` one time.
 - The release workflow runs when a pull request merges into `dev`.
 - The label workflow reads conventional commit titles.

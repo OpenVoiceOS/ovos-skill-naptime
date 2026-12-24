@@ -62,7 +62,7 @@ A Mark 1 enclosure draws them.
 | `eyes_brightness` | `enclosure.eyes.level` | Dims from 30 to 12 at sleep, and returns to 30 at wake-up. |
 | `eyes_look` | `enclosure.eyes.look` | Looks down at sleep. |
 | `eyes_reset` | `enclosure.eyes.reset` | At wake-up. |
-| `eyes_blink` | `enclosure.eyes.blink` | At wake-up. |
+| `eyes_blink` | `enclosure.eyes.blink` | When `ovos.listener.awoken` arrives. |
 
 ## Face on the screen
 
