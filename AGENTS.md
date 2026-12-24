@@ -36,7 +36,8 @@ Tests of `.github/workflows/ovoscope.yml`, which needs the system packages `swig
 .venv/bin/pytest test/end2end/
 ```
 
-Lint: `.github/workflows/lint.yml` runs `ruff`.
+Lint: `.github/workflows/lint.yml` runs `ruff`, which only reports.
+It also runs `actionlint` over the workflow files, and a finding there fails the job.
 
 ```bash
 uvx ruff check .

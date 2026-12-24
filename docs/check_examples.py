@@ -16,6 +16,9 @@ LOCALE = ROOT / "locale"
 # Topic of each SpecMessage member the skill uses (ovos_spec_tools/messages.py)
 SPEC_TOPICS = {"SpecMessage.LISTENER_SLEEP": "ovos.listener.sleep",
                "SpecMessage.LISTENER_AWOKEN": "ovos.listener.awoken"}
+# Message of each EnclosureAPI method (ovos_gui_api_client/enclosure.py)
+EYE_TOPICS = {"eyes_brightness": "enclosure.eyes.level", "eyes_look": "enclosure.eyes.look",
+              "eyes_reset": "enclosure.eyes.reset", "eyes_blink": "enclosure.eyes.blink"}
 
 errors = []
 compared = 0
@@ -174,8 +177,9 @@ for header, actual in ((("Message", "In the source", "When"), sent),
         check(code(topic) == expected, f"topic {topic} does not match {name}")
 
 eyes = {c.func.attr for c in calls if ast.unparse(c.func).startswith("self.enclosure.")}
-documented = {code(r[0]) for r in bus[("Method call", "Message", "When")]}
-check(documented == eyes, f"eye methods {documented} != source {eyes}")
+documented = {code(r[0]): code(r[1]) for r in bus[("Method call", "Message", "When")]}
+check(documented == {m: EYE_TOPICS.get(m) for m in eyes},
+      f"eye methods {documented} != source {eyes}")
 
 for error in errors:
     print("FAIL", error)

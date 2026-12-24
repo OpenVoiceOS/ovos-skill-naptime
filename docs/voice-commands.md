@@ -49,9 +49,12 @@ With [ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener)
 5. The skill says "I'm awake", when the sleep intent started the sleep.
 
 The listener detects "wake up" with a wake-up hotword, not with the files of this skill.
-`listener.stand_up_word` names that hotword, and the default is `wake_up`.
+
+A wake-up hotword is an entry of `hotwords` with `"wakeup": true`.
+`listener.stand_up_word` enables the entry with that name when the entry has no `active` value.
+The default of `listener.stand_up_word` is `wake_up`.
 The default `mycroft.conf` defines `wake_up` for the English phrase "wake up".
-For a phrase in another language, configure that hotword.
+For a phrase in another language, change that entry and keep `"wakeup": true`.
 The [wake word page](https://openvoiceos.github.io/beta-technical-manual/wake-word-plugins/) of the manual describes wake-up words.
 
 ## Wake the listener with text
@@ -76,7 +79,7 @@ After that time, wake the listener by voice.
 
 The skill speaks the value of `listener.wake_word` when `hotwords` has a key with that name.
 Set `listener.wake_word` to a key of `hotwords`.
-With another value, the sleep command can stop with an error.
+With another value, the sleep command can stop with an error, and the listener stays awake.
 
 ## Languages
 
@@ -104,8 +107,7 @@ ls locale
 ## Limits
 
 - During sleep, the wake word can still start the listening signals of the device.
-  One signal is the listen sound.
-- On a Mark 1, the wake word still animates the listening mouth.
+  One signal is the listen sound. On a Mark 1, another signal is the listening mouth.
   Read [issue 17](https://github.com/OpenVoiceOS/ovos-skill-naptime/issues/17).
 
 ---
